@@ -1,0 +1,74 @@
+[
+  {
+    "plantId": 1,
+    "plantName": "Snake Plant",
+    "category": "Air Purifier",
+    "price": 18,
+    "rating": 4.8,
+    "availableStock": 10,
+    "careLevel": "Easy",
+    "description": "A hardy plant that purifies indoor air and thrives in low light.",
+    "image": "https://i.postimg.cc/example1.png",
+    "providerName": "UrbanGreen Studio"
+  },
+  {
+    "plantId": 2,
+    "plantName": "Fiddle Leaf Fig",
+    "category": "Decor",
+    "price": 35,
+    "rating": 4.5,
+    "availableStock": 5,
+    "careLevel": "Moderate",
+    "description": "A decorative indoor plant that enhances your living space.",
+    "image": "https://i.postimg.cc/example2.png",
+    "providerName": "UrbanGreen Studio"
+  },
+  {
+    "plantId": 3,
+    "plantName": "Peace Lily",
+    "category": "Air Purifier",
+    "price": 22,
+    "rating": 4.7,
+    "availableStock": 8,
+    "careLevel": "Easy",
+    "description": "A lush green plant with beautiful white flowers.",
+    "image": "https://i.postimg.cc/example3.png",
+    "providerName": "UrbanGreen Studio"
+  },
+  {
+    "plantId": 4,
+    "plantName": "Aloe Vera",
+    "category": "Medicinal",
+    "price": 15,
+    "rating": 4.6,
+    "availableStock": 12,
+    "careLevel": "Easy",
+    "description": "A popular indoor plant known for its healing properties.",
+    "image": "https://i.postimg.cc/example4.png",
+    "providerName": "UrbanGreen Studio"
+  },
+  {
+    "plantId": 5,
+    "plantName": "Monstera",
+    "category": "Decor",
+    "price": 40,
+    "rating": 4.5,
+    "availableStock": 4,
+    "careLevel": "Moderate",
+    "description": "A large decorative plant with unique hole-patterned leaves.",
+    "image": "https://i.postimg.cc/example5.png",
+    "providerName": "UrbanGreen Studio"
+  },
+  {
+    "plantId": 6,
+    "plantName": "Spider Plant",
+    "category": "Air Purifier",
+    "price": 20,
+    "rating": 4.7,
+    "availableStock": 9,
+    "careLevel": "Easy",
+    "description": "Thrives in bright indirect light and purifies indoor air.",
+    "image": "https://i.postimg.cc/example6.png",
+    "providerName": "UrbanGreen Studio"
+  }
+]
